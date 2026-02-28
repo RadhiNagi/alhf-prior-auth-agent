@@ -1,0 +1,64 @@
+PRIOR AUTHORIZATION APPEALS AND DENIALS PROCESS
+==================================================
+
+UNDERSTANDING DENIALS:
+
+COMMON DENIAL REASONS:
+1. Medical Necessity Not Established
+   - Clinical documentation insufficient
+   - Condition does not meet criteria for requested service
+   - Alternative treatments not attempted
+
+2. Administrative Denial
+   - Authorization not obtained before service
+   - Incorrect CPT or ICD-10 codes
+   - Provider not in network
+   - Missing required documentation
+
+3. Experimental/Investigational
+   - Treatment not FDA-approved for the diagnosis
+   - Insufficient evidence of effectiveness
+   - Clinical trials available as alternative
+
+APPEAL LEVELS:
+
+LEVEL 1 - INTERNAL APPEAL (First Appeal):
+Timeline: Must file within 60 days of denial
+Process:
+- Submit written appeal with additional documentation
+- Include peer-reviewed literature supporting medical necessity
+- Provide updated clinical notes
+- Request peer-to-peer review with medical director
+Decision: Within 30 days (standard) or 72 hours (urgent)
+
+LEVEL 2 - SECOND INTERNAL APPEAL:
+Timeline: Must file within 60 days of Level 1 denial
+Process:
+- Different reviewer than Level 1
+- May include independent medical expert review
+- Patient may submit personal statement
+Decision: Within 30 days
+
+LEVEL 3 - EXTERNAL REVIEW:
+Timeline: Must file within 4 months of final internal denial
+Process:
+- Independent Review Organization (IRO) reviews case
+- IRO decision is binding on the insurance company
+- Patient pays no fee for external review
+Decision: Within 45 days (standard) or 72 hours (urgent)
+
+EXPEDITED APPEAL:
+Available when standard timeline could:
+- Seriously jeopardize patient's life or health
+- Jeopardize ability to regain maximum function
+- Subject patient to severe pain without treatment
+Timeline: Decision within 72 hours
+
+TIPS FOR SUCCESSFUL APPEALS:
+1. Always request the specific denial reason in writing
+2. Address each denial reason point-by-point
+3. Include peer-reviewed medical literature
+4. Get a letter from the treating physician
+5. Document all phone calls (date, time, representative name)
+6. Keep copies of all submitted documents
+7. Meet all filing deadlines

@@ -1,0 +1,86 @@
+version: '3.8'
+
+services:
+  # ---- SERVICE 1: FastAPI Backend ----
+  # The brain - handles questions, feedback, and ALHF logic
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "8001:8000"
+    environment:
+      - OPENAI_API_KEY=${OPENAI_API_KEY}
+      - CHROMA_HOST=chromadb
+      - CHROMA_PORT=8000
+      - DATABASE_URL=postgresql://alhf:alhf_pass@postgres:5432/alhf_db
+    depends_on:
+      postgres:
+        condition: service_healthy
+      chromadb:
+        condition: service_started
+    volumes:
+      - ./app:/app/app
+      - ./data:/app/data
+      - ./scripts:/app/scripts
+      - ./tests:/app/tests
+    networks:
+      - alhf-network
+
+  # ---- SERVICE 2: ChromaDB (NEW! Not in Project B) ----
+  # The LIBRARY - stores document chunks as vectors for semantic search
+  # Think: "a smart filing cabinet that understands MEANING, not just keywords"
+  chromadb:
+    image: chromadb/chroma:0.6.3
+    ports:
+      - "8002:8000"
+    volumes:
+      - chroma_data:/chroma/chroma
+    environment:
+      - ANONYMIZED_TELEMETRY=false
+    networks:
+      - alhf-network
+
+  # ---- SERVICE 3: PostgreSQL (same as Project B) ----
+  # Stores feedback history, conversation logs, metadata
+  postgres:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_DB: alhf_db
+      POSTGRES_USER: alhf
+      POSTGRES_PASSWORD: alhf_pass
+    ports:
+      - "5433:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: [ "CMD-SHELL", "pg_isready -U alhf -d alhf_db" ]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+    networks:
+      - alhf-network
+
+  # ---- SERVICE 4: Streamlit Dashboard ----
+  # The chat interface where users ask questions and give feedback
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    ports:
+      - "8502:8501"
+    environment:
+      - API_URL=http://api:8000
+    depends_on:
+      - api
+    networks:
+      - alhf-network
+
+volumes:
+  chroma_data:
+  postgres_data:
+
+
+networks:
+  alhf-network:
+    driver: bridge

@@ -1,0 +1,47 @@
+IMAGING SERVICES PRIOR AUTHORIZATION REQUIREMENTS
+==================================================
+
+ADVANCED IMAGING REQUIRING PRIOR AUTH:
+
+1. MRI (Magnetic Resonance Imaging)
+   CPT Codes: 70551-70559, 71550-71552, 72141-72159, 73218-73225
+   - All MRI studies require prior authorization
+   - Must include clinical indication and relevant diagnosis (ICD-10)
+   - Prior conservative treatment of 6 weeks required for musculoskeletal MRI
+   - Exception: Brain MRI for suspected stroke (emergency)
+
+2. CT SCAN (Computed Tomography)
+   CPT Codes: 70450-70498, 71250-71275, 72125-72133, 73200-73206
+   - CT with contrast requires prior authorization
+   - CT without contrast: authorization needed only for repeat studies
+   - CT Angiography always requires authorization
+   - Exception: CT Head for acute trauma in emergency department
+
+3. PET SCAN (Positron Emission Tomography)
+   CPT Codes: 78811-78816
+   - ALL PET scans require prior authorization
+   - Must demonstrate that results will change treatment plan
+   - Oncology PET: must have confirmed or highly suspected malignancy
+   - Cardiac PET: must have inconclusive prior stress test results
+
+4. NUCLEAR MEDICINE
+   CPT Codes: 78300-78399, 78800-78804
+   - Bone scans require authorization
+   - Thyroid uptake and scan require authorization
+   - Exception: VQ scan for suspected pulmonary embolism (urgent)
+
+SUBMISSION REQUIREMENTS:
+- Patient demographics (name, DOB, member ID)
+- Ordering physician NPI and contact information
+- CPT code for the requested procedure
+- ICD-10 diagnosis code(s)
+- Clinical notes supporting medical necessity
+- Results of prior imaging or conservative treatment
+- Expected facility and scheduled date
+
+DENIAL REASONS (COMMON):
+- Insufficient clinical documentation
+- Alternative less-invasive imaging not attempted
+- Duplicate study within 90 days without new symptoms
+- Diagnosis does not support the requested imaging
+- Missing required conservative treatment trial

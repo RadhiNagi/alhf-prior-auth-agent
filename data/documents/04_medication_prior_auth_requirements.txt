@@ -1,0 +1,46 @@
+MEDICATION PRIOR AUTHORIZATION REQUIREMENTS
+==================================================
+
+MEDICATIONS REQUIRING PRIOR AUTHORIZATION:
+
+1. SPECIALTY MEDICATIONS (Biologics):
+   - Humira (adalimumab) - Rheumatoid arthritis, Crohn's
+   - Enbrel (etanercept) - Rheumatoid arthritis, psoriasis
+   - Keytruda (pembrolizumab) - Oncology
+   - Ozempic (semaglutide) - Type 2 diabetes
+   - Dupixent (dupilumab) - Atopic dermatitis, asthma
+
+   Requirements:
+   - Diagnosis must match FDA-approved indication
+   - Step therapy: must try generic/preferred alternatives first
+   - Lab results confirming diagnosis (e.g., HbA1c for diabetes)
+   - Prescriber must be appropriate specialist
+
+2. CONTROLLED SUBSTANCES (extended use):
+   - Opioids beyond 7-day acute supply
+   - Benzodiazepines beyond 30-day supply
+   - Stimulants for ADHD (adults)
+
+   Requirements:
+   - Pain management agreement on file
+   - Urine drug screen within 90 days
+   - Documentation of non-pharmacological treatments tried
+   - Prescription Drug Monitoring Program (PDMP) check
+
+3. HIGH-COST MEDICATIONS (>$1,000/month):
+   - Requires cost-effectiveness justification
+   - Generic alternatives must be documented as tried or contraindicated
+   - Quantity limits may apply
+
+STEP THERAPY PROTOCOL:
+Step 1: Generic first-line medication (must try for 30 days)
+Step 2: Preferred brand alternative (must try for 30 days)
+Step 3: Non-preferred brand (requires prior auth with step 1+2 failure)
+Step 4: Specialty/biologic (requires prior auth with full documentation)
+
+APPEALS PROCESS:
+If a medication prior auth is denied:
+1. Peer-to-peer review with insurance medical director
+2. Written appeal within 60 days with additional documentation
+3. External review by independent organization
+4. State insurance commissioner complaint (if all else fails)

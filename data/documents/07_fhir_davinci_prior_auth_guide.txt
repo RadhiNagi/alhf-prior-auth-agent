@@ -1,0 +1,64 @@
+FHIR AND DA VINCI IMPLEMENTATION GUIDE FOR PRIOR AUTHORIZATION
+==================================================
+
+WHAT IS FHIR?
+FHIR (Fast Healthcare Interoperability Resources) is an international
+standard for exchanging healthcare information electronically.
+It uses RESTful APIs to allow different healthcare systems to communicate.
+
+WHAT IS DA VINCI?
+Da Vinci is a private sector initiative that creates FHIR implementation
+guides for specific healthcare use cases, including prior authorization.
+
+DA VINCI PRIOR AUTH SUPPORT (PAS):
+The Prior Authorization Support Implementation Guide defines how to:
+1. Submit prior authorization requests electronically
+2. Check status of pending authorizations
+3. Receive authorization decisions
+4. Update or cancel existing requests
+
+KEY FHIR RESOURCES FOR PRIOR AUTH:
+
+1. Claim Resource (ClaimResponse):
+   - Used to submit the prior auth request
+   - Contains: patient info, provider info, diagnosis, procedure
+   - Status values: active, cancelled, draft, entered-in-error
+
+2. CommunicationRequest Resource:
+   - Used when additional information is needed
+   - Payer sends this to request missing documentation
+   - Provider responds with requested clinical data
+
+3. Task Resource:
+   - Tracks the workflow status of the authorization
+   - States: requested, accepted, in-progress, completed, rejected
+
+ELECTRONIC PRIOR AUTH WORKFLOW:
+
+Step 1: Provider submits Claim resource via FHIR API
+Step 2: Payer receives and validates the request
+Step 3: If info needed → Payer sends CommunicationRequest
+Step 4: Provider responds with additional documentation
+Step 5: Payer makes determination
+Step 6: ClaimResponse sent back with decision:
+        - approved (with auth number)
+        - denied (with reason code)
+        - pended (need more time/info)
+
+BENEFITS OF ELECTRONIC PRIOR AUTH:
+- Reduces processing time from 5 days to minutes
+- Eliminates fax-based workflows
+- Standardized format reduces errors
+- Real-time status checking
+- Automatic attachment of clinical documentation
+
+X12 278 TRANSACTION:
+The traditional electronic prior auth standard is the X12 278.
+Da Vinci PAS aims to modernize this with FHIR-based APIs.
+Many payers still accept X12 278 alongside FHIR.
+
+IMPLEMENTATION TIMELINE:
+- CMS Final Rule (2024): Payers must implement electronic prior auth
+- Compliance deadline: January 2026
+- Must support FHIR R4 APIs
+- Must provide real-time status checking

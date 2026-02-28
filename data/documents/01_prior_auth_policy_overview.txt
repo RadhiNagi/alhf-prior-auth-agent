@@ -1,0 +1,41 @@
+HEALTHCARE PRIOR AUTHORIZATION POLICY GUIDE
+Version 3.2 | Effective: January 2024
+==================================================
+
+SECTION 1: WHAT IS PRIOR AUTHORIZATION?
+
+Prior authorization (also called pre-authorization or pre-certification)
+is a requirement from health insurance companies that a healthcare provider
+must obtain APPROVAL before performing a specific service, procedure,
+or prescribing a medication.
+
+PURPOSE:
+Prior authorization ensures that the proposed treatment is medically
+necessary, appropriate for the patient's condition, and cost-effective.
+It helps prevent unnecessary procedures and controls healthcare costs.
+
+WHEN IS PRIOR AUTH REQUIRED?
+Prior authorization is typically required for:
+- Advanced imaging (MRI, CT scan, PET scan)
+- Surgical procedures (non-emergency)
+- Specialty medications and biologics
+- Durable medical equipment (DME)
+- Physical therapy beyond initial evaluation
+- Mental health services beyond 8 sessions
+- Home health services
+- Genetic testing
+- Transplant evaluations
+
+WHEN IS PRIOR AUTH NOT REQUIRED?
+- Emergency services (stabilization)
+- Preventive care (annual wellness visits)
+- Routine lab work (CBC, metabolic panel)
+- Standard X-rays
+- Primary care office visits
+- Vaccinations covered under preventive benefits
+
+TURNAROUND TIMES:
+- Urgent/Emergency requests: 24 hours
+- Standard requests: 5 business days
+- Medication requests: 72 hours
+- Retrospective reviews: 30 calendar days

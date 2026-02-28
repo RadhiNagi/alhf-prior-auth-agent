@@ -1,0 +1,61 @@
+DURABLE MEDICAL EQUIPMENT (DME) PRIOR AUTHORIZATION REQUIREMENTS
+==================================================
+
+DME CATEGORIES AND REQUIREMENTS:
+
+1. WHEELCHAIRS AND MOBILITY DEVICES:
+   - Manual wheelchair: prior auth if >$500
+   - Power wheelchair: ALWAYS requires prior auth
+   - Scooter: ALWAYS requires prior auth
+
+   Requirements:
+   - Face-to-face evaluation within 45 days
+   - Detailed mobility assessment by PT/OT
+   - Home assessment for power wheelchair
+   - Documentation that condition is expected to last >3 months
+   - Prescription from treating physician (not DME supplier)
+
+2. CPAP/BiPAP EQUIPMENT:
+   - Initial CPAP: requires prior auth
+   - Replacement: auth needed if <5 years old
+   - Supplies (masks, tubing): no auth for standard replacements
+
+   Requirements:
+   - Sleep study (polysomnography) confirming AHI >= 5
+   - For BiPAP: AHI >= 15 OR CPAP failure documented
+   - Compliance review at 90 days (>4 hours/night, 70% of nights)
+   - Non-compliance may result in equipment recall
+
+3. HOSPITAL BEDS:
+   - Semi-electric bed: prior auth required
+   - Full-electric bed: prior auth + medical justification
+   - Alternating pressure mattress: prior auth required
+
+   Requirements:
+   - Medical condition requiring positioning changes
+   - Documentation that standard bed is inadequate
+   - Home safety assessment
+
+4. PROSTHETICS AND ORTHOTICS:
+   - All prosthetic limbs: prior auth required
+   - Custom orthotics: prior auth if >$500
+   - Off-the-shelf orthotics: no auth needed
+
+   Requirements:
+   - Prescription with specific device details
+   - Clinical notes documenting functional need
+   - Rehabilitation potential assessment
+
+RENTAL VS PURCHASE:
+- Equipment <$150: purchase only
+- Equipment $150-$1,000: rental for 10 months, then purchase option
+- Equipment >$1,000: case-by-case determination
+
+DOCUMENTATION CHECKLIST FOR ALL DME:
+☐ Physician prescription (signed and dated)
+☐ ICD-10 diagnosis code
+☐ HCPCS code for specific equipment
+☐ Clinical notes (last 6 months)
+☐ Patient's functional limitations
+☐ Expected duration of need
+☐ Home assessment (if applicable)

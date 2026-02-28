@@ -1,0 +1,47 @@
+SURGICAL SERVICES PRIOR AUTHORIZATION REQUIREMENTS
+==================================================
+
+CATEGORIES OF SURGICAL PROCEDURES:
+
+CATEGORY A - ALWAYS REQUIRES PRIOR AUTH:
+- Joint replacement (CPT 27447 - knee, 27130 - hip)
+- Spinal fusion (CPT 22551, 22612, 22630)
+- Bariatric surgery (CPT 43644, 43645, 43775)
+- Cardiac surgery (CABG, valve replacement)
+- Transplant surgery (all organs)
+- Cosmetic procedures with medical indication
+
+CATEGORY B - PRIOR AUTH REQUIRED OVER THRESHOLD:
+- Arthroscopic procedures: auth required if >2 in 12 months
+- Cataract surgery: auth required for second eye within 6 months
+- Hernia repair: auth required for recurrent hernia
+- Tonsillectomy in adults (over age 18)
+
+CATEGORY C - NO PRIOR AUTH NEEDED:
+- Emergency surgery (life-threatening conditions)
+- Appendectomy (emergency)
+- Cesarean section (emergency)
+- Fracture repair (acute trauma)
+- Incision and drainage of abscess
+
+BARIATRIC SURGERY SPECIFIC REQUIREMENTS:
+1. BMI >= 40, OR BMI >= 35 with comorbidities
+2. Documentation of 6-month supervised weight loss program
+3. Psychological evaluation within 12 months
+4. Nutritional counseling (minimum 3 sessions)
+5. No active substance abuse
+6. Letter of medical necessity from treating physician
+7. Sleep study if BMI >= 40
+
+SPINAL SURGERY SPECIFIC REQUIREMENTS:
+1. Failed conservative treatment for minimum 6 weeks
+   (physical therapy, medications, injections)
+2. MRI or CT imaging within 6 months confirming pathology
+3. Neurological examination documenting deficits
+4. Pain management consultation
+5. For fusion: must demonstrate instability or failed decompression
+
+SUBMISSION DEADLINE:
+Prior authorization must be obtained at least 5 business days
+before the scheduled surgery date. Failure to obtain authorization
+may result in claim denial.
