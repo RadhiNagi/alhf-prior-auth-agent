@@ -1,5 +1,19 @@
 # 🧠 ALHF Prior-Auth Knowledge Agent
 
+## Screenshots
+
+### Swagger - Ask Question
+![Swagger QA](docs/screenshots/swagger_qa.png)
+
+### Swagger - Expert Feedback
+![Swagger Feedback](docs/screenshots/swagger_feedback.png)
+
+### Streamlit Dashboard
+![Dashboard](docs/screenshots/streamlit_dashboard.png)
+
+### Evaluation Results
+![Evaluation](docs/screenshots/evaluation_results.png)
+
 A **RAG-based healthcare QA agent** that learns from natural language feedback using the **ALHF (Agent Learning from Human Feedback)** paradigm from Databricks research.
 
 ## What Makes This Special
