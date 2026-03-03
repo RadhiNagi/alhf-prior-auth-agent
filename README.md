@@ -11,8 +11,11 @@
 ### Streamlit Dashboard
 ![Dashboard](docs/screenshots/streamlit_dashboard.png)
 
-### Evaluation Results
+### Evaluation Results when Threshold = 0.3
 ![Evaluation](docs/screenshots/evaluation_results.png)
+
+### Evaluation Results when Threshold = 0.6
+![Evaluation](docs/screenshots/evaluation_results1.png)
 
 A **RAG-based healthcare QA agent** that learns from natural language feedback using the **ALHF (Agent Learning from Human Feedback)** paradigm from Databricks research.
 
