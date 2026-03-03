@@ -31,30 +31,32 @@ TEST_QUESTIONS = [
 ]
 
 # ---- Expert Feedback to Apply ----
+
+
 FEEDBACK_BATCH = [
     {
         "question": "Does MRI need prior authorization?",
         "answer": "Yes",
-        "feedback_text": "Always include the specific CPT code range when discussing any imaging procedure authorization",
+        "feedback_text": "When discussing imaging authorization, always list the specific CPT code ranges for each modality mentioned",
+        "category": "accuracy"
+    },
+    {
+        "question": "How do I appeal a denied prior authorization?",
+        "answer": "File an appeal",
+        "feedback_text": "Always include all 3 appeal levels with timelines: Level 1 internal (60 days to file), Level 2 internal (60 days), Level 3 external review by IRO (4 months, binding)",
         "category": "accuracy"
     },
     {
         "question": "What is the turnaround time?",
         "answer": "5 days",
-        "feedback_text": "Always mention ALL turnaround times: urgent (24h), standard (5 business days), medication (72h), retrospective (30 days)",
-        "category": "response_style"
-    },
-    {
-        "question": "How do I appeal?",
-        "answer": "File an appeal",
-        "feedback_text": "Include all 3 appeal levels with specific timelines: Level 1 (60 days to file, 30 day decision), Level 2 (60 days), External Review (4 months, 45 day decision)",
+        "feedback_text": "List all turnaround times: urgent 24 hours, standard 5 business days, medication 72 hours, retrospective 30 calendar days",
         "category": "accuracy"
     },
     {
-        "question": "What about surgery?",
-        "answer": "Needs auth",
-        "feedback_text": "When discussing surgical requirements, also mention related imaging and conservative treatment prerequisites",
-        "category": "retrieval"
+        "question": "Is CPAP equipment covered?",
+        "answer": "Needs prior auth",
+        "feedback_text": "For DME equipment questions, mention the sleep study requirement (AHI threshold), compliance monitoring at 90 days, and the rental vs purchase policy",
+        "category": "accuracy"
     },
 ]
 

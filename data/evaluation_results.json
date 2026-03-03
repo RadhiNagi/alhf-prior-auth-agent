@@ -1,114 +1,114 @@
 {
-  "baseline_avg": 76.0,
-  "after_avg": 70.2,
-  "improvement": -5.8,
+  "baseline_avg": 62.7,
+  "after_avg": 69.9,
+  "improvement": 7.2,
   "adherence_rate": 100.0,
   "feedback_count": 4,
   "test_questions_count": 10,
   "document_chunks": 25,
   "baseline_results": {
     "Does MRI need prior authorization?": {
-      "answer_preview": "Yes, all MRI studies require prior authorization. This includes providing a clinical indication and ...",
+      "answer_preview": "Yes, MRI (Magnetic Resonance Imaging) requires prior authorization. According to the imaging service...",
       "score": 100.0,
-      "feedback_used": 1
+      "feedback_used": 4
     },
     "What are the requirements for bariatric surgery?": {
-      "answer_preview": "The requirements for bariatric surgery include the following:\n\n1. **BMI Criteria**: \n   - A Body Mas...",
+      "answer_preview": "The requirements for bariatric surgery include the following:\n\n1. **BMI Requirements**: \n   - A Body...",
       "score": 100.0,
-      "feedback_used": 1
+      "feedback_used": 4
     },
     "How do I appeal a denied prior authorization?": {
-      "answer_preview": "To appeal a denied prior authorization, follow these steps:\n\n1. **Request the Specific Denial Reason...",
-      "score": 50.0,
-      "feedback_used": 1
-    },
-    "What CPT codes require imaging authorization?": {
-      "answer_preview": "The following CPT codes require prior authorization for imaging services:\n\n1. **MRI (Magnetic Resona...",
-      "score": 100.0,
-      "feedback_used": 1
-    },
-    "Is CPAP equipment covered without prior auth?": {
-      "answer_preview": "No, CPAP equipment requires prior authorization for initial setups. Replacement CPAP equipment also ...",
-      "score": 20.0,
-      "feedback_used": 1
-    },
-    "What is the turnaround time for urgent prior auth requests?": {
-      "answer_preview": "The turnaround time for urgent prior authorization requests is 24 hours....",
-      "score": 40.0,
-      "feedback_used": 1
-    },
-    "What documentation is needed for a power wheelchair?": {
-      "answer_preview": "For a power wheelchair, the following documentation is required for prior authorization:\n\n1. **Face-...",
-      "score": 100.0,
-      "feedback_used": 1
-    },
-    "How does FHIR improve prior authorization?": {
-      "answer_preview": "FHIR improves prior authorization by modernizing the process through the use of RESTful APIs, which ...",
-      "score": 50.0,
-      "feedback_used": 1
-    },
-    "What medications require step therapy?": {
-      "answer_preview": "The medications that require step therapy are primarily specialty medications (biologics). The step ...",
-      "score": 100.0,
-      "feedback_used": 1
-    },
-    "What are common reasons for prior auth denial?": {
-      "answer_preview": "Common reasons for prior authorization denial include:\n\n1. **Medical Necessity Not Established**:\n  ...",
-      "score": 100.0,
-      "feedback_used": 1
-    }
-  },
-  "after_results": {
-    "Does MRI need prior authorization?": {
-      "answer_preview": "Yes, MRI (Magnetic Resonance Imaging) requires prior authorization. The specific CPT code range for ...",
-      "score": 100.0,
-      "feedback_used": 4,
-      "query_rewritten": true
-    },
-    "What are the requirements for bariatric surgery?": {
-      "answer_preview": "The requirements for bariatric surgery include the following:\n\n1. **BMI Criteria**: \n   - A Body Mas...",
-      "score": 100.0,
-      "feedback_used": 4,
-      "query_rewritten": true
-    },
-    "How do I appeal a denied prior authorization?": {
-      "answer_preview": "To appeal a denied prior authorization, follow these steps:\n\n1. **Request the Denial Reason**: Alway...",
+      "answer_preview": "To appeal a denied prior authorization, follow these steps based on the appeals process:\n\n1. **Reque...",
       "score": 62.5,
-      "feedback_used": 4,
-      "query_rewritten": true
+      "feedback_used": 5
     },
     "What CPT codes require imaging authorization?": {
       "answer_preview": "The following CPT code ranges require prior authorization for imaging services:\n\n1. **MRI (Magnetic ...",
       "score": 100.0,
-      "feedback_used": 4,
-      "query_rewritten": true
+      "feedback_used": 4
     },
     "Is CPAP equipment covered without prior auth?": {
-      "answer_preview": "No, CPAP equipment requires prior authorization. Specifically, initial CPAP devices need prior auth,...",
+      "answer_preview": "No, CPAP equipment requires prior authorization for initial requests. Replacement CPAP equipment als...",
       "score": 20.0,
-      "feedback_used": 4,
-      "query_rewritten": true
+      "feedback_used": 5
     },
     "What is the turnaround time for urgent prior auth requests?": {
       "answer_preview": "The turnaround time for urgent prior authorization requests is 24 hours....",
       "score": 40.0,
-      "feedback_used": 4,
-      "query_rewritten": true
+      "feedback_used": 5
     },
     "What documentation is needed for a power wheelchair?": {
-      "answer_preview": "For a power wheelchair, the following documentation is required for prior authorization:\n\n1. **Face-...",
+      "answer_preview": "I'm sorry, but the context documents provided do not contain information regarding the documentation...",
+      "score": 12.5,
+      "feedback_used": 4
+    },
+    "How does FHIR improve prior authorization?": {
+      "answer_preview": "FHIR (Fast Healthcare Interoperability Resources) improves prior authorization by providing a standa...",
+      "score": 50.0,
+      "feedback_used": 5
+    },
+    "What medications require step therapy?": {
+      "answer_preview": "Step therapy is typically required for high-cost medications (those costing over $1,000/month). The ...",
+      "score": 75.0,
+      "feedback_used": 4
+    },
+    "What are common reasons for prior auth denial?": {
+      "answer_preview": "Common reasons for prior authorization denial include:\n\n1. **Medical Necessity Not Established**:\n  ...",
+      "score": 66.7,
+      "feedback_used": 5
+    }
+  },
+  "after_results": {
+    "Does MRI need prior authorization?": {
+      "answer_preview": "Yes, MRI (Magnetic Resonance Imaging) requires prior authorization. All MRI studies must include a c...",
       "score": 100.0,
       "feedback_used": 4,
       "query_rewritten": true
     },
-    "How does FHIR improve prior authorization?": {
-      "answer_preview": "FHIR (Fast Healthcare Interoperability Resources) improves prior authorization by enabling electroni...",
-      "score": 37.5,
+    "What are the requirements for bariatric surgery?": {
+      "answer_preview": "The requirements for bariatric surgery include the following:\n\n1. **BMI Criteria**: A Body Mass Inde...",
+      "score": 100.0,
       "feedback_used": 4,
       "query_rewritten": true
     },
+    "How do I appeal a denied prior authorization?": {
+      "answer_preview": "To appeal a denied prior authorization, you can follow these steps based on the appeals and denials ...",
+      "score": 75.0,
+      "feedback_used": 5,
+      "query_rewritten": false
+    },
+    "What CPT codes require imaging authorization?": {
+      "answer_preview": "The following CPT code ranges require prior authorization for imaging services:\n\n1. **MRI (Magnetic ...",
+      "score": 100.0,
+      "feedback_used": 5,
+      "query_rewritten": false
+    },
+    "Is CPAP equipment covered without prior auth?": {
+      "answer_preview": "No, CPAP equipment requires prior authorization for initial requests. Additionally, replacement CPAP...",
+      "score": 20.0,
+      "feedback_used": 5,
+      "query_rewritten": false
+    },
+    "What is the turnaround time for urgent prior auth requests?": {
+      "answer_preview": "The turnaround time for urgent prior authorization requests is 24 hours. Additionally, here are all ...",
+      "score": 100.0,
+      "feedback_used": 5,
+      "query_rewritten": false
+    },
+    "What documentation is needed for a power wheelchair?": {
+      "answer_preview": "The context documents provided do not contain specific information regarding the documentation requi...",
+      "score": 12.5,
+      "feedback_used": 4,
+      "query_rewritten": true
+    },
+    "How does FHIR improve prior authorization?": {
+      "answer_preview": "FHIR (Fast Healthcare Interoperability Resources) improves prior authorization by providing a standa...",
+      "score": 50.0,
+      "feedback_used": 5,
+      "query_rewritten": false
+    },
     "What medications require step therapy?": {
-      "answer_preview": "Medications that require step therapy typically include high-cost medications (those costing more th...",
+      "answer_preview": "Step therapy is required for high-cost medications (those costing over $1,000/month). The protocol i...",
       "score": 75.0,
       "feedback_used": 4,
       "query_rewritten": true
@@ -116,8 +116,8 @@
     "What are common reasons for prior auth denial?": {
       "answer_preview": "Common reasons for prior authorization denial include:\n\n1. **Medical Necessity Not Established**:\n  ...",
       "score": 66.7,
-      "feedback_used": 4,
-      "query_rewritten": true
+      "feedback_used": 5,
+      "query_rewritten": false
     }
   }
 }

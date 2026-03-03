@@ -98,7 +98,7 @@ class FeedbackMemory:
         self,
         query: str,
         top_k: int = 5,
-        relevance_threshold: float = 0.3,
+        relevance_threshold: float = 0.6,
         category_filter: Optional[str] = None
     ) -> List[dict]:
         """
